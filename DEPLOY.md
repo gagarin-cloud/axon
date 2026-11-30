@@ -113,7 +113,7 @@ gg deploy axon/gateway:8080 axon-gateway:$AXON_TAG \
 gg domain add axon/gateway
 ```
 
-`gg domain add` prints the address, something like `https://gateway-<project-id>.fr-par-1.apps.gagarin.cloud`.
+`gg domain add` prints the address, something like `https://gateway-<project-id>.fr-par-1.garin.app`.
 To use your own hostname, run `gg domain add axon/gateway memory.example.com` and create the DNS record it prints.
 
 Connect an agent:
